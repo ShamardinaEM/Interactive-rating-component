@@ -1,0 +1,115 @@
+.attribution {
+    text-align: center;
+}
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+.rating-group input[type="radio"] {
+    display: none;
+}
+main {
+  display: flex;
+    width: min(100% - 1em, 42ch);
+    height: 40ch;
+    border-radius: 20px;
+    margin: auto;
+    background: linear-gradient(hsl(213, 19%, 18%) 10%, hsl(213, 19%, 11%) 90%);
+}
+.screen {
+  margin: auto;
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 90%;
+}
+.star-icon span {
+    display: flex;
+    padding: 1em;
+    background-color: hsl(215, 16%, 23%);
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+}
+h1 {
+    font-size: 32px;
+}
+p {
+    color: hsl(217, 12%, 63%);
+}
+.rating-group {
+    display: flex;
+    justify-content: space-between;
+}
+.rating-group label {
+    display: flex;
+    justify-content: center;
+    padding: 1em;
+    background-color: hsl(215, 16%, 23%);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    align-items: center;
+    color: hsl(217, 12%, 63%);
+    font-weight: 600;
+    cursor: pointer;
+}
+.rating-group input[type="radio"] + label {
+    transition: 0.3s all ease;
+}
+.rating-group input[type="radio"]:hover + label {
+    color: hsl(216, 12%, 8%);
+    background: hsl(25, 97%, 53%);
+}
+.rating-group input[type="radio"]:checked + label {
+    color: hsl(216, 12%, 8%);
+    background: white;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+.notActive {
+    display: none;
+}
+.submit-btn {
+    padding: 0.7em;
+    border-radius: 20px;
+    border: transparent;
+    background-color: hsl(25, 97%, 53%);
+    text-transform: uppercase;
+    color: hsl(216, 12%, 8%);
+    font-weight: 700;
+    transition: 0.3s all ease;
+    cursor: pointer;
+}
+.submit-btn:hover {
+    color: hsl(216, 12%, 8%);
+    background: white;
+}
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7em;
+}
+.block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5em;
+    justify-content: center;
+}
+.selectedRate {
+    display: flex;
+    align-items: center;
+    font-weight: 300;
+    font-size: 12px;
+    padding: 0.7em 1em;
+    color: hsl(25, 97%, 53%);
+    background: hsl(215, 16%, 23%);
+    border-radius: 20px;
+}
+.info {
+    text-align: center;
+}

@@ -1,0 +1,1 @@
+🌐 Демо — [https://shamardinaem.github.io/Interactive-rating-component/](https://shamardinaem.github.io/Interactive-rating-component/)
